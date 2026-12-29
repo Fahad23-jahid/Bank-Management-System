@@ -1,8 +1,10 @@
+import formatCurrency from "../utils/formatCurrency";
+
 function BalanceCard({ title, amount }) {
   return (
-    <div className="card">
-      <h3>{title}</h3>
-      <h2>{amount}</h2>
+    <div className="summary-card">
+      <p>{title}</p>
+      <strong>{formatCurrency(amount)}</strong>
     </div>
   );
 }
